@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" role="img" aria-label="Photos travel from the phone through the home wifi to the computer">
+<rect x="20" y="25" width="60" height="90" rx="10" fill="#fff" stroke="#333" stroke-width="4"/><circle cx="50" cy="100" r="5" fill="#333"/>
+<path d="M150 70 q50 -45 100 0 M170 80 q30 -25 60 0" fill="none" stroke="#1d5fa8" stroke-width="6" stroke-linecap="round"/><circle cx="200" cy="90" r="6" fill="#1d5fa8"/>
+<rect x="310" y="25" width="80" height="55" rx="6" fill="#fff" stroke="#333" stroke-width="4"/><rect x="335" y="85" width="30" height="10" fill="#333"/><rect x="320" y="95" width="60" height="8" rx="3" fill="#333"/>
+<text x="50" y="128" font-size="14" text-anchor="middle" font-family="sans-serif" fill="#333">Phone</text><text x="200" y="128" font-size="14" text-anchor="middle" font-family="sans-serif" fill="#333">Home wifi</text><text x="350" y="128" font-size="14" text-anchor="middle" font-family="sans-serif" fill="#333">Computer</text></svg>

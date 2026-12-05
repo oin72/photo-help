@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A question box asking if you allow Owen to help. The Allow button is the one to press. A bar at the top of the screen has an End button to stop at any time.">
+<rect width="640" height="300" fill="#fff"/>
+<g font-family="sans-serif" font-size="18" fill="#222">
+<rect x="40" y="10" width="560" height="40" rx="6" fill="#2b2b2b"/><text x="60" y="36" fill="#fff" font-size="15">Owen is helping you</text>
+<rect x="450" y="17" width="64" height="26" rx="5" fill="#c0392b"/><text x="482" y="36" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">End</text>
+<text x="535" y="36" fill="#fff" font-size="13">stop</text>
+<path d="M482 80 V56" stroke="#d62828" stroke-width="4"/><path d="M482 52 l-6 10 M482 52 l6 10" stroke="#d62828" stroke-width="4"/>
+<text x="360" y="88" fill="#d62828" font-weight="700" font-size="15">To stop at any time, press End</text>
+<rect x="100" y="110" width="440" height="170" rx="10" fill="#f7f7f7" stroke="#555" stroke-width="2"/>
+<text x="120" y="148" font-weight="700">Allow Owen to help you?</text>
+<text x="120" y="176" font-size="15" fill="#555">Owen will be able to move the mouse</text>
+<text x="120" y="198" font-size="15" fill="#555">and use the keyboard on your computer.</text>
+<rect x="140" y="218" width="150" height="44" rx="8" fill="#1d5fa8" stroke="#d62828" stroke-width="4"/><text x="215" y="247" text-anchor="middle" fill="#fff" font-weight="700">Allow</text>
+<rect x="320" y="218" width="150" height="44" rx="8" fill="#fff" stroke="#888" stroke-width="2"/><text x="395" y="247" text-anchor="middle" fill="#555">No</text>
+</g>
+</svg>

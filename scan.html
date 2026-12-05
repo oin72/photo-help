@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First-time check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>First-time check</h1>
+  <p class="lead">This helps Owen get your photos sorted and safe. It takes about 10 minutes of your time, and most of that is waiting.</p>
+
+  <div class="card">
+    <strong>Before you start</strong>
+    <ul>
+      <li>Use the <strong>computer where your photos are kept</strong>.</li>
+      <li>If your photos are on a <strong>separate drive</strong> (a small box plugged in with a cable), make sure it is <strong>plugged in</strong>.</li>
+      <li>Keep the computer <strong>switched on and awake</strong> until the end. Please do not close the lid.</li>
+    </ul>
+  </div>
+
+  <div class="card safe">
+    <strong>What will happen</strong>
+    <ol>
+      <li>A small program looks at your computer. It finds your photo folders and counts your photos.</li>
+      <li>It sends a short report to Owen by itself. You do not need to do anything else.</li>
+    </ol>
+    <p><strong>Nothing is changed, moved or deleted. Your photos are not sent.</strong></p>
+    <p>The report holds: the <em>names</em> of your folders and photos and how big they are; which photo, backup and remote-help programs your computer has (and their ID numbers); the computer's name and wifi name; and how much space is free. It does not read any passwords.</p>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <strong>Start the check</strong>
+      <p><strong>The quick way</strong> (usually no warnings):</p>
+      <ol>
+        <li>Press this button: <button id="copycmd" class="big">Copy the start line</button>
+          <span id="copied" class="small" hidden>Copied.</span></li>
+        <li>Hold down the <strong>Windows key</strong> (the key with the four squares, bottom left) and press <strong>R</strong>. A small box opens.<br>
+          <span class="small">No box? Click the <strong>Start</strong> button, type the word <strong>Run</strong>, and press Enter.</span></li>
+        <li>Press <strong>Ctrl</strong> and <strong>V</strong> together. A long line of writing appears. You do not need to read it. Press <strong>Enter</strong>.</li>
+      </ol>
+      <label class="small" for="cmd">The start line (you do not need to type here):</label>
+      <input id="cmd" class="small" style="width:100%" readonly value="powershell -NoProfile -ExecutionPolicy Bypass -Command &quot;iwr -useb https://oin72.github.io/photo-help/tools/check-software.ps1 | iex&quot;">
+      <p><strong>Did that not work?</strong> Use <a href="tools/Check-my-computer.bat" download>this helper file</a> instead.</p>
+      <div class="card">
+        <p>Your computer may show a warning about the file. This is normal for a new file.</p>
+        <p><strong>In Edge:</strong> press the three dots <strong>…</strong> beside the file, then <strong>Keep</strong>, then <strong>Show more</strong>, then <strong>Keep anyway</strong>.</p>
+        <p><strong>In Chrome:</strong> beside the file press <strong>Keep</strong>.</p>
+        <p>Then open the file from the download arrow at the top right of the browser. If a blue box says <strong>"Windows protected your PC"</strong>, press <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+      </div>
+    </li>
+
+    <li>
+      <strong>Wait</strong>
+      <p>A black window opens with writing in it. It shows <strong>1 of 5</strong>, <strong>2 of 5</strong> and so on, and later a blue bar that shows how long is left.</p>
+      <p>Please leave it alone. Small collections take a few minutes. Very large ones can take an hour or more, so it is fine to do something else and come back. Just keep the computer awake.</p>
+      <p>If it asks "Do you want to allow this app to make changes?", press <strong>No</strong> and tell Owen.</p>
+    </li>
+
+    <li>
+      <strong>All done</strong>
+      <p>At the end it says <strong>The results have been sent to Owen</strong>. Press <strong>Enter</strong> to close the window. Thank you!</p>
+      <div class="card">If it says the results <strong>could not be sent</strong>, a window opens showing a file called <em>photo-check-results</em>. Please tell Owen. You do not need to do anything with the file.</div>
+    </li>
+  </ol>
+
+  <p>Back to <a href="./">your photo guide</a>.</p>
+</main>
+<script type="module" src="scan.js"></script>
+</body>
+</html>
