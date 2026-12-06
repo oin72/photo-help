@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="The small oval plug that goes into the phone">
+<rect x="10" y="40" width="150" height="40" rx="20" fill="#444"/><rect x="160" y="30" width="120" height="60" rx="14" fill="#888"/><rect x="280" y="45" width="60" height="30" rx="15" fill="#bbb" stroke="#333" stroke-width="4"/><rect x="292" y="56" width="36" height="8" rx="4" fill="#333"/>
+<text x="180" y="112" font-size="16" text-anchor="middle" font-family="sans-serif" fill="#333">Small, oval, same both ways up</text></svg>
